@@ -45,7 +45,7 @@ const TOOLS = [
 ];
 
 async function vercelFetch(path: string) {
-  const token = process.env.VERCEL_TOKEN;
+  const token = process.env.MY_VERCEL_TOKEN;
   if (!token) throw new Error('VERCEL_TOKEN environment variable is missing.');
 
   const res = await fetch(`${VERCEL_API}${path}`, {
